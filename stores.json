@@ -68,8 +68,8 @@
     "zip": "19805",
     "phone": "302-994-2511",
     "website": "va.gov",
-    "lat": 39.7412393,
-    "lng": -75.6053583
+    "lat": 39.7406357,
+    "lng": -75.6049335
   },
   {
     "id": "4164380675",
@@ -94,18 +94,6 @@
     "website": "https://www.footandankleassoc.com/",
     "lat": 35.7849719,
     "lng": -78.5907586
-  },
-  {
-    "id": "6957433885",
-    "name": "OrthoCarolina - Foot and Ankle Institute - Charlotte, NC",
-    "address": "4601 Park Road",
-    "city": "Charlotte",
-    "state": "NC",
-    "zip": "28209",
-    "phone": "7043391073",
-    "website": "orthocarolina.com",
-    "lat": 35.1684828,
-    "lng": -80.8499047
   },
   {
     "id": "6854017058",
@@ -226,6 +214,18 @@
     "website": "https://wspodiatry.com",
     "lat": 41.7899498,
     "lng": -87.8928659
+  },
+  {
+    "id": "10874875938",
+    "name": "Forte Sports Medicine - Greenwood, IN",
+    "address": "201 Pennsylvania Parkway",
+    "city": "Indianapolis",
+    "state": "IN",
+    "zip": "46280",
+    "phone": "1 (317) 208-1591",
+    "website": "https://forteortho.com",
+    "lat": 39.7683331,
+    "lng": -86.1583502
   },
   {
     "id": "14925375822",
@@ -548,8 +548,8 @@
     "zip": "60103",
     "phone": "6303721100",
     "website": "https://www.suburbanortho.com/locations/bartlett-illinois/?utm_source=GBP_intrepy&utm_medium=Suburb",
-    "lat": 41.9512042,
-    "lng": -88.2056242
+    "lat": 41.95106,
+    "lng": -88.206495
   },
   {
     "id": "7186989734",
@@ -620,8 +620,8 @@
     "zip": "79416",
     "phone": "+18067974985",
     "website": "www.greatbones.com",
-    "lat": 33.60323,
-    "lng": -101.913362
+    "lat": 33.593353,
+    "lng": -101.916419
   },
   {
     "id": "16369219980",
@@ -692,8 +692,8 @@
     "zip": "78758",
     "phone": "+1 512-450-0101",
     "website": "austinfootandanklecenter.com",
-    "lat": 30.3708473,
-    "lng": -97.7249943
+    "lat": 30.3711681,
+    "lng": -97.7247135
   },
   {
     "id": "15262479475",
@@ -728,8 +728,8 @@
     "zip": "01107",
     "phone": "4137854666",
     "website": "https://neortho.com",
-    "lat": 42.1244551,
-    "lng": -72.6115833
+    "lat": 42.121761,
+    "lng": -72.611009
   },
   {
     "id": "6937830420",
@@ -824,8 +824,8 @@
     "zip": "75246",
     "phone": "+1 844-279-3627",
     "website": "bswhealth.com",
-    "lat": 32.7916975,
-    "lng": -96.7796632
+    "lat": 32.7921184,
+    "lng": -96.7750728
   },
   {
     "id": "16724815794",
@@ -874,18 +874,6 @@
     "website": "bayfootandankle.com",
     "lat": 30.3935337,
     "lng": -86.4957834
-  },
-  {
-    "id": "10874875938",
-    "name": "Forte Sports Medicine - Greenwood, IN",
-    "address": "201 Pennsylvania Parkway",
-    "city": "Indianapolis",
-    "state": "IN",
-    "zip": "46280",
-    "phone": "1 (317) 208-1591",
-    "website": "https://forteortho.com",
-    "lat": 39.7683331,
-    "lng": -86.1583502
   },
   {
     "id": "9160073313",
@@ -984,6 +972,18 @@
     "lng": -116.3568267
   },
   {
+    "id": "6957433885",
+    "name": "OrthoCarolina - Foot and Ankle Institute - Charlotte, NC",
+    "address": "4601 Park Road",
+    "city": "Charlotte",
+    "state": "NC",
+    "zip": "28209",
+    "phone": "7043391073",
+    "website": "orthocarolina.com",
+    "lat": 35.1684828,
+    "lng": -80.8499047
+  },
+  {
     "id": "11575364359",
     "name": "Premier Foot & Ankle Center - Oakbrook Terrace, IL",
     "address": "6810 State Route 162",
@@ -992,8 +992,8 @@
     "zip": "62062",
     "phone": "+16302619500",
     "website": "https://oakbrookpodiatrist.com/",
-    "lat": 41.8559698,
-    "lng": -87.9579237
+    "lat": 41.8556844,
+    "lng": -87.9615705
   },
   {
     "id": "8128373013",
@@ -1004,8 +1004,8 @@
     "zip": "69101",
     "phone": "+1 308-532-3600",
     "website": "https://gpfootandankle.com/",
-    "lat": 41.13032,
-    "lng": -100.7702747
+    "lat": 41.1269601,
+    "lng": -100.7701649
   },
   {
     "id": "14908803084",
@@ -1112,8 +1112,8 @@
     "zip": "76040",
     "phone": "+18172835151",
     "website": "footteamtexas.com",
-    "lat": 32.8323586,
-    "lng": -97.1197728
+    "lat": 32.8324516,
+    "lng": -97.1197621
   },
   {
     "id": "7167489449",
@@ -1148,8 +1148,8 @@
     "zip": "12203",
     "phone": "1 (518) 482-4321",
     "website": "https://albanypodiatry.com",
-    "lat": 42.6839082,
-    "lng": -73.8373568
+    "lat": 42.6840322,
+    "lng": -73.8372098
   },
   {
     "id": "7187059366",
@@ -1210,6 +1210,18 @@
     "website": "https://nomshealthcare.com",
     "lat": 41.4561002,
     "lng": -82.7115813
+  },
+  {
+    "id": "31921443889",
+    "name": "Mayo Clinic - Rochester, MN",
+    "address": "200 First St S W",
+    "city": "Rochester",
+    "state": "MN",
+    "zip": "55905",
+    "phone": "+1 800-664-4542",
+    "website": "https://mayo.edu",
+    "lat": 44.0234387,
+    "lng": -92.4630182
   },
   {
     "id": "29289448329",
@@ -1352,8 +1364,8 @@
     "zip": "02301",
     "phone": "+15085834500",
     "website": "https://www.va.gov/boston-health-care/locations/brockton-va-medical-center/",
-    "lat": 42.0602699,
-    "lng": -71.0535323
+    "lat": 42.0608175,
+    "lng": -71.0531918
   },
   {
     "id": "28867486987",
@@ -1388,8 +1400,8 @@
     "zip": "30135",
     "phone": "+1 404-217-2700",
     "website": "gabluefoot.com",
-    "lat": 33.7458572,
-    "lng": -84.7617982
+    "lat": 33.7467822,
+    "lng": -84.759494
   },
   {
     "id": "36445318991",
@@ -1448,8 +1460,8 @@
     "zip": "76092",
     "phone": "972-556-2885",
     "website": "allstarortho.com",
-    "lat": 32.9410076,
-    "lng": -97.1383101
+    "lat": 32.9416795,
+    "lng": -97.1370342
   },
   {
     "id": "36528392840",
@@ -1520,8 +1532,8 @@
     "zip": "83301",
     "phone": "+1 208-731-6321",
     "website": "idahofoot.com",
-    "lat": 42.5780846,
-    "lng": -114.4816447
+    "lat": 42.5779557,
+    "lng": -114.4841869
   },
   {
     "id": "30279621461",
@@ -1820,8 +1832,8 @@
     "zip": "34655",
     "phone": "727-372-6637",
     "website": "floridajointcare.com",
-    "lat": 28.1898371,
-    "lng": -82.6667834
+    "lat": 28.1898351,
+    "lng": -82.6667804
   },
   {
     "id": "36527335793",
@@ -2060,8 +2072,8 @@
     "zip": "71203",
     "phone": "(318) 397-1574",
     "website": "https://thefootandankleclinicofwestmonroe.com",
-    "lat": 32.5235116,
-    "lng": -92.0779293
+    "lat": 32.52376,
+    "lng": -92.077786
   },
   {
     "id": "19382388664",
@@ -2108,8 +2120,8 @@
     "zip": "86001",
     "phone": "+1 928-772-5320",
     "website": "",
-    "lat": 35.2103479,
-    "lng": -111.640698
+    "lat": 35.2103481,
+    "lng": -111.6406038
   },
   {
     "id": "31952097066",
@@ -2328,18 +2340,6 @@
     "lng": -94.8832791
   },
   {
-    "id": "31921443889",
-    "name": "Mayo Clinic - Rochester, MN",
-    "address": "200 First St S W",
-    "city": "Rochester",
-    "state": "MN",
-    "zip": "55905",
-    "phone": "+1 800-664-4542",
-    "website": "https://mayo.edu",
-    "lat": 44.0234387,
-    "lng": -92.4630182
-  },
-  {
     "id": "31481069881",
     "name": "Advanced Foot & Ankle Care Specialists - Dallas, TX",
     "address": "4228 N Central Expy #210",
@@ -2372,8 +2372,8 @@
     "zip": "33322",
     "phone": "1 (954) 476-9024",
     "website": "https://www.drdavidkmorris.com/",
-    "lat": 26.1486625,
-    "lng": -80.2610486
+    "lat": 26.1471291,
+    "lng": -80.2664117
   },
   {
     "id": "32359294814",
@@ -2396,8 +2396,8 @@
     "zip": "02747",
     "phone": "+15089732211",
     "website": "https://www.southcoast.org/doctors/seth-odonnell-md/#/appointment-chooser/providerId/TC103071/patientTypeId",
-    "lat": 41.6573801,
-    "lng": -70.9887592
+    "lat": 41.653734,
+    "lng": -70.9875699
   },
   {
     "id": "39467263814",
@@ -2528,8 +2528,8 @@
     "zip": "34119",
     "phone": "239-566-8800",
     "website": "gulfcoastfootcare.com",
-    "lat": 26.2128855,
-    "lng": -81.733637
+    "lat": 26.2130295,
+    "lng": -81.7334744
   },
   {
     "id": "40965480961",
@@ -2588,8 +2588,8 @@
     "zip": "29036",
     "phone": "8033149640",
     "website": "https://www.lexmed.com/find-a-doctor/doctors-offices/detail/1341/lexington-orthopaedics-and-sports-medicine",
-    "lat": 34.1736053,
-    "lng": -81.3295588
+    "lat": 34.1731677,
+    "lng": -81.3301619
   },
   {
     "id": "42350016026",
@@ -2732,8 +2732,8 @@
     "zip": "27540",
     "phone": "(919) 467-4992",
     "website": "https://www.caryortho.com/",
-    "lat": 35.642737,
-    "lng": -78.832946
+    "lat": 35.642967,
+    "lng": -78.8329875
   },
   {
     "id": "42179594423",
@@ -2876,8 +2876,8 @@
     "zip": "14215",
     "phone": "(716) 834-9200",
     "website": "https://www.va.gov/western-new-york-health-care/",
-    "lat": 42.9512149,
-    "lng": -78.8135953
+    "lat": 42.9513029,
+    "lng": -78.812284
   },
   {
     "id": "36650774618",
@@ -2890,18 +2890,6 @@
     "website": "https://www.tjregionalhealth.org/locations/?query=podiatry&services=Podiatry&cities=Campbellsville",
     "lat": 37.3394894,
     "lng": -85.3611573
-  },
-  {
-    "id": "36776496823",
-    "name": "Olympia Orthopaedic Associates - East Side Clinic - Olympia, WA (Lilly)",
-    "address": "615 Lilly Rd NE",
-    "city": "Olympia",
-    "state": "WA",
-    "zip": "98506",
-    "phone": "(360) 709-6230",
-    "website": "https://olyortho.com/",
-    "lat": 47.055742,
-    "lng": -122.8448011
   },
   {
     "id": "40806072112",
@@ -2948,8 +2936,8 @@
     "zip": "27215",
     "phone": "(336) 538-6885",
     "website": "https://www.triadfoot.com/tfac/",
-    "lat": 36.080798,
-    "lng": -79.5166439
+    "lat": 36.0832283,
+    "lng": -79.5169355
   },
   {
     "id": "36785444356",
@@ -2984,8 +2972,8 @@
     "zip": "46526",
     "phone": "(574) 533-0300",
     "website": "https://www.osmc.com/contact-locations/orthopedic-clinic-goshen-in/",
-    "lat": 41.5515293,
-    "lng": -85.808715
+    "lat": 41.5517039,
+    "lng": -85.8075771
   },
   {
     "id": "45071409668",
@@ -3216,6 +3204,18 @@
     "lng": -117.8723596
   },
   {
+    "id": "36776496823",
+    "name": "Olympia Orthopaedic Associates - East Side Clinic - Olympia, WA (Lilly)",
+    "address": "615 Lilly Rd NE",
+    "city": "Olympia",
+    "state": "WA",
+    "zip": "98506",
+    "phone": "(360) 709-6230",
+    "website": "https://olyortho.com/",
+    "lat": 47.055742,
+    "lng": -122.8448011
+  },
+  {
     "id": "39767112976",
     "name": "Peachtree Orthopedics - Marietta, GA (Johnson Ferry Road, East Cobb)",
     "address": "1163 Johnson Ferry Rd Ste 200",
@@ -3248,8 +3248,8 @@
     "zip": "34655",
     "phone": "727-312-3355",
     "website": "https://www.adventhealth.com/hospital/adventhealth-north-pinellas/find-doctor/doctor/ronald-troxell-dpm-1851754824",
-    "lat": 28.174485,
-    "lng": -82.6708969
+    "lat": 28.1730643,
+    "lng": -82.6726071
   },
   {
     "id": "46734626466",
@@ -3416,8 +3416,8 @@
     "zip": "50125",
     "phone": "5156661151",
     "website": "https://www.indianolafootandankle.com/",
-    "lat": 41.3744817,
-    "lng": -93.5594612
+    "lat": 41.3740685,
+    "lng": -93.5593573
   },
   {
     "id": "37393105934",
@@ -3428,8 +3428,8 @@
     "zip": "76135",
     "phone": "(817) 238-8400",
     "website": "https://www.advancedfootdoc.com/",
-    "lat": 32.8157848,
-    "lng": -97.4230046
+    "lat": 32.8157803,
+    "lng": -97.4246954
   },
   {
     "id": "41548501543",
@@ -3608,8 +3608,8 @@
     "zip": "74006",
     "phone": "402-207-9168",
     "website": "https://prfootandankle.com/service-area/bartlesville/",
-    "lat": 36.7301632,
-    "lng": -95.9352685
+    "lat": 36.7294198,
+    "lng": -95.9349877
   },
   {
     "id": "53948800134",
@@ -3644,8 +3644,8 @@
     "zip": "73034",
     "phone": "(405) 768-1600",
     "website": "saintsortho.com",
-    "lat": 35.6522465,
-    "lng": -97.4175151
+    "lat": 35.6520431,
+    "lng": -97.4173658
   },
   {
     "id": "56925003055",
@@ -3656,8 +3656,8 @@
     "zip": "50312",
     "phone": "(515) 271-1731",
     "website": "https://www.dmuclinic.org/services/foot-and-ankle-podiatry/",
-    "lat": 41.583729,
-    "lng": -93.6608318
+    "lat": 41.5820811,
+    "lng": -93.6617632
   },
   {
     "id": "56463453197",
@@ -3956,8 +3956,8 @@
     "zip": "27612",
     "phone": "9197815600",
     "website": "raleighortho.com",
-    "lat": 35.8342315,
-    "lng": -78.6969032
+    "lat": 35.822644,
+    "lng": -78.708631
   },
   {
     "id": "53077351351",
@@ -3968,8 +3968,8 @@
     "zip": "52403",
     "phone": "3193625118",
     "website": "pcofiowa.com",
-    "lat": 41.9827914,
-    "lng": -91.6589458
+    "lat": 41.983357,
+    "lng": -91.6582274
   },
   {
     "id": "54662948386",
@@ -4040,8 +4040,8 @@
     "zip": "78712",
     "phone": "+18338822737",
     "website": "https://uthealthaustin.org",
-    "lat": 30.2781932,
-    "lng": -97.7346461
+    "lat": 30.2771723,
+    "lng": -97.7350891
   },
   {
     "id": "49540512563",
@@ -4124,8 +4124,8 @@
     "zip": "75216",
     "phone": "(214) 742-8387",
     "website": "https://www.va.gov/north-texas-health-care/",
-    "lat": 32.6946156,
-    "lng": -96.7888898
+    "lat": 32.6955002,
+    "lng": -96.7870724
   },
   {
     "id": "55357469360",
@@ -4248,18 +4248,6 @@
     "lng": -71.4327732
   },
   {
-    "id": "57140785968",
-    "name": "McFarland Clinic - Marshalltown, IA",
-    "address": "421 East Merle Hibbs Boulevard",
-    "city": "Marshalltown",
-    "state": "IA",
-    "zip": "50158",
-    "phone": "641-753-4161",
-    "website": "https://www.mcfarlandclinic.com/",
-    "lat": 42.0135393,
-    "lng": -92.9079831
-  },
-  {
     "id": "53141265236",
     "name": "The Steadman Clinic - Frisco, CO",
     "address": "226 Lusher Ct",
@@ -4280,8 +4268,8 @@
     "zip": "17101",
     "phone": "+14126478762",
     "website": "https://www.upmc.com/locations/hospitals/harrisburg",
-    "lat": 40.2584313,
-    "lng": -76.8802424
+    "lat": 40.2577319,
+    "lng": -76.8797312
   },
   {
     "id": "49162224541",
@@ -4292,8 +4280,8 @@
     "zip": "37067",
     "phone": " 615-791-2630",
     "website": "bjit.org",
-    "lat": 35.9176626,
-    "lng": -86.8170332
+    "lat": 35.9176646,
+    "lng": -86.8170337
   },
   {
     "id": "57020841814",
@@ -4316,8 +4304,8 @@
     "zip": "37174",
     "phone": "(931) 347-2663",
     "website": "https://toa.com/locations/spring-hill",
-    "lat": 35.7362895,
-    "lng": -86.9119459
+    "lat": 35.7360787,
+    "lng": -86.9119671
   },
   {
     "id": "55508213866",
@@ -4328,8 +4316,8 @@
     "zip": "27608",
     "phone": "(919) 829-0076",
     "website": "https://www.northcarolinafootandankle.com/",
-    "lat": 35.7998576,
-    "lng": -78.6457365
+    "lat": 35.7997938,
+    "lng": -78.6462718
   },
   {
     "id": "51465814343",
@@ -4392,6 +4380,18 @@
     "lng": -80.6454979
   },
   {
+    "id": "57140785968",
+    "name": "McFarland Clinic - Marshalltown, IA",
+    "address": "421 East Merle Hibbs Boulevard",
+    "city": "Marshalltown",
+    "state": "IA",
+    "zip": "50158",
+    "phone": "641-753-4161",
+    "website": "https://www.mcfarlandclinic.com/",
+    "lat": 42.0135393,
+    "lng": -92.9079831
+  },
+  {
     "id": "48492222784",
     "name": "Hammond Foot and Ankle - Provo, UT",
     "address": "364 W 2230 N",
@@ -4436,8 +4436,8 @@
     "zip": "98108",
     "phone": "800-329-8387",
     "website": "https://www.va.gov/puget-sound-health-care/locations/seattle-va-medical-center/",
-    "lat": 47.5630816,
-    "lng": -122.3068931
+    "lat": 47.5624114,
+    "lng": -122.3083385
   },
   {
     "id": "56468476575",
@@ -4460,8 +4460,8 @@
     "zip": "72143",
     "phone": "(501) 207-4700",
     "website": "https://www.va.gov/central-arkansas-health-care/locations/searcy-va-clinic/",
-    "lat": 35.236427,
-    "lng": -91.7336323
+    "lat": 35.21796,
+    "lng": -91.7324233
   },
   {
     "id": "53948580628",
@@ -4664,8 +4664,8 @@
     "zip": "85008",
     "phone": "(602) 222-3032",
     "website": "https://www.pongratzop.com/",
-    "lat": 33.4565279,
-    "lng": -111.9698753
+    "lat": 33.4725175,
+    "lng": -111.9696621
   },
   {
     "id": "53077176991",
@@ -4808,8 +4808,8 @@
     "zip": "20678",
     "phone": "410.535.4884",
     "website": "https://precisionorthomd.com/",
-    "lat": 38.5418716,
-    "lng": -76.5892559
+    "lat": 38.5418717,
+    "lng": -76.5892521
   },
   {
     "id": "58352464435",
@@ -5024,8 +5024,8 @@
     "zip": "35801",
     "phone": "(256) 539-2728 ",
     "website": "visittoc.com",
-    "lat": 34.720931,
-    "lng": -86.577119
+    "lat": 34.7208804,
+    "lng": -86.5770831
   },
   {
     "id": "58603063679",
@@ -5036,7 +5036,7 @@
     "zip": "79410",
     "phone": "(806) 793-6811",
     "website": "https://drmarkbarinque.com/",
-    "lat": 33.5739851,
+    "lat": 33.5748894,
     "lng": -101.896532
   },
   {
@@ -5072,8 +5072,8 @@
     "zip": "27514",
     "phone": "(919) 960-8858",
     "website": "https://www.chapelhillfootandankle.com/",
-    "lat": 35.9299412,
-    "lng": -79.0326502
+    "lat": 35.9299903,
+    "lng": -79.0324639
   },
   {
     "id": "57983053659",
