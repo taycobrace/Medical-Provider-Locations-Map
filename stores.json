@@ -1,17 +1,5 @@
 [
   {
-    "id": "18538092847",
-    "name": "Marion, IN - VAMC",
-    "address": "1700 East 38th Street",
-    "city": "Marion",
-    "state": "IN",
-    "zip": "46953",
-    "phone": "765-674-3321",
-    "website": "va.gov",
-    "lat": 40.5196898,
-    "lng": -85.6380802
-  },
-  {
     "id": "18403808133",
     "name": "Florida Orthopaedic Institute - Temple Terrace, FL",
     "address": "13020 Telecom Parkway North",
@@ -44,8 +32,8 @@
     "zip": "14215",
     "phone": "7168985216",
     "website": "ecmc.edu",
-    "lat": 42.9276244,
-    "lng": -78.830416
+    "lat": 42.9266228,
+    "lng": -78.8304193
   },
   {
     "id": "15320904192",
@@ -188,20 +176,20 @@
     "zip": "49006",
     "phone": "1 (269) 373-1019",
     "website": "https://kalamazoopodiatry.com",
-    "lat": 42.2950542,
-    "lng": -85.637859
+    "lat": 42.294877,
+    "lng": -85.637763
   },
   {
-    "id": "11575548720",
-    "name": "DiFranco Family Foot Care - Erie, PA",
-    "address": "3939 W Ridge Road, Suite C1",
-    "city": "Erie",
-    "state": "PA",
-    "zip": "16506",
-    "phone": "+1 814-217-0618",
-    "website": "https://eriepodiatry.com",
-    "lat": 42.1294712,
-    "lng": -80.0852695
+    "id": "18686210665",
+    "name": "Ankle and Foot Centers of America - Newnan, GA",
+    "address": "28 Evergold court",
+    "city": "Newnan",
+    "state": "GA",
+    "zip": "30265",
+    "phone": "7704876716",
+    "website": "https://ankleandfootcenters.com",
+    "lat": 33.4779931,
+    "lng": -84.7103257
   },
   {
     "id": "16371998794",
@@ -236,8 +224,8 @@
     "zip": "28806",
     "phone": "8283501880",
     "website": "https://moorefootandankle.com",
-    "lat": 35.57426,
-    "lng": -82.6139434
+    "lat": 35.5742604,
+    "lng": -82.6139439
   },
   {
     "id": "3921164101",
@@ -250,6 +238,18 @@
     "website": "https://kineticfootandankle.com",
     "lat": 40.8937272,
     "lng": -74.2071168
+  },
+  {
+    "id": "10875782677",
+    "name": "CAO - The Orthopaedic Foot & Ankle Center \u2013 Falls Church, VA",
+    "address": "6707 Democracy Boulevard",
+    "city": "Falls Church",
+    "state": "VA",
+    "zip": "20817",
+    "phone": "703-584-2040",
+    "website": "cfaortho.com",
+    "lat": 38.882334,
+    "lng": -77.1710914
   },
   {
     "id": "14928122126",
@@ -274,18 +274,6 @@
     "website": "https://www.lakeridgefootankle.com/",
     "lat": 38.4250819,
     "lng": -77.389884
-  },
-  {
-    "id": "18686210665",
-    "name": "Ankle and Foot Centers of America - Newnan, GA",
-    "address": "28 Evergold court",
-    "city": "Newnan",
-    "state": "GA",
-    "zip": "30265",
-    "phone": "7704876716",
-    "website": "https://ankleandfootcenters.com",
-    "lat": 33.4779931,
-    "lng": -84.7103257
   },
   {
     "id": "9108567173",
@@ -384,6 +372,18 @@
     "lng": -84.5546295
   },
   {
+    "id": "18686304298",
+    "name": "Douglas S. Robinson, DPM - Campbell, CA",
+    "address": "131 East Hamilton Ave.",
+    "city": "Campbell",
+    "state": "CA",
+    "zip": "95008",
+    "phone": "4083703338",
+    "website": "https://www.drrobinson.net/",
+    "lat": 37.2942348,
+    "lng": -121.9490696
+  },
+  {
     "id": "7186461611",
     "name": "USFAS - Shepherdsville, KY (Comprehensive Foot and Ankle Centers)",
     "address": "1905 West Hebron Lane",
@@ -420,18 +420,6 @@
     "lng": -87.9054402
   },
   {
-    "id": "18686292136",
-    "name": "St. Charles Foot & Ankle Center - St. Charles, IL",
-    "address": "2320 DEAN ST",
-    "city": "ST. CHARLES",
-    "state": "IL",
-    "zip": "60175",
-    "phone": "1 (630) 584-4200",
-    "website": "drbpodiatry.com",
-    "lat": 41.9193081,
-    "lng": -88.3417656
-  },
-  {
     "id": "10874971455",
     "name": "USFAS - Charlottesville, VA (Abbey Road)",
     "address": "15215 Shady Grove Rd",
@@ -452,8 +440,8 @@
     "zip": "84604",
     "phone": "8013743010",
     "website": "randygarrdpm.com",
-    "lat": 40.2524442,
-    "lng": -111.6592464
+    "lat": 40.2525232,
+    "lng": -111.6592371
   },
   {
     "id": "18686320976",
@@ -478,6 +466,18 @@
     "website": "https://yourfootdocs.com",
     "lat": 41.8755616,
     "lng": -87.6244212
+  },
+  {
+    "id": "18686292136",
+    "name": "St. Charles Foot & Ankle Center - St. Charles, IL",
+    "address": "2320 DEAN ST",
+    "city": "ST. CHARLES",
+    "state": "IL",
+    "zip": "60175",
+    "phone": "1 (630) 584-4200",
+    "website": "drbpodiatry.com",
+    "lat": 41.9193081,
+    "lng": -88.3417656
   },
   {
     "id": "14908790443",
@@ -540,18 +540,6 @@
     "lng": -114.034857
   },
   {
-    "id": "18686233751",
-    "name": "Bethel Medical Center for Foot and Ankle - Amarillo, TX",
-    "address": "500 Quail Creek Drive UNIT A",
-    "city": "Amarillo",
-    "state": "TX",
-    "zip": "79124",
-    "phone": "8068030765",
-    "website": "https://bethelamarillo.com",
-    "lat": 35.20729,
-    "lng": -101.8371192
-  },
-  {
     "id": "18440437765",
     "name": "Orlando, FL - VAMC",
     "address": "13800 Veterans Way",
@@ -596,8 +584,8 @@
     "zip": "01107",
     "phone": "4137854666",
     "website": "https://neortho.com",
-    "lat": 42.1244551,
-    "lng": -72.6115833
+    "lat": 42.121761,
+    "lng": -72.611009
   },
   {
     "id": "10875675802",
@@ -610,6 +598,18 @@
     "website": "www.greatbones.com",
     "lat": 33.593353,
     "lng": -101.916419
+  },
+  {
+    "id": "10519645719",
+    "name": "Westfield Foot and Ankle - Westfield, IN",
+    "address": "16411 Southpark Dr, Suite B",
+    "city": "Westfield",
+    "state": "IN",
+    "zip": "46074",
+    "phone": "+13178966655",
+    "website": "https://westfieldfoot.com",
+    "lat": 40.0428151,
+    "lng": -86.1274888
   },
   {
     "id": "16369219980",
@@ -680,8 +680,8 @@
     "zip": "78758",
     "phone": "+1 512-450-0101",
     "website": "austinfootandanklecenter.com",
-    "lat": 30.3711681,
-    "lng": -97.7247135
+    "lat": 30.3708473,
+    "lng": -97.7249943
   },
   {
     "id": "15262479475",
@@ -744,6 +744,18 @@
     "lng": -105.0004504
   },
   {
+    "id": "17221890937",
+    "name": "Allied Health and Chiropractic - Cleveland, OH",
+    "address": "1810 West 25th St. Unit 1",
+    "city": "Cleveland",
+    "state": "OH",
+    "zip": "44113",
+    "phone": "2166859975",
+    "website": "https://www.alliedhealthandchiro.com/",
+    "lat": 41.4996574,
+    "lng": -81.6936772
+  },
+  {
     "id": "4173089494",
     "name": "Albany Podiatry - Albany, NY",
     "address": "6 EXECUTIVE PARK DR",
@@ -776,8 +788,8 @@
     "zip": "75246",
     "phone": "+1 844-279-3627",
     "website": "bswhealth.com",
-    "lat": 32.7921184,
-    "lng": -96.7750728
+    "lat": 32.7906059,
+    "lng": -96.7809488
   },
   {
     "id": "16724815794",
@@ -836,8 +848,8 @@
     "zip": "60014",
     "phone": "+1 847-639-5800",
     "website": "https://illinoisfoot.com",
-    "lat": 42.2486921,
-    "lng": -88.2935504
+    "lat": 42.2486906,
+    "lng": -88.2938505
   },
   {
     "id": "9160073313",
@@ -876,18 +888,6 @@
     "lng": -100.783739
   },
   {
-    "id": "17384179124",
-    "name": "Associated Podiatrists, P.C. - Novi, MI",
-    "address": "26750 Providence Park Suite 130",
-    "city": "Novi",
-    "state": "MI",
-    "zip": "48374",
-    "phone": "2483485300",
-    "website": "associatedpodiatristspc.com",
-    "lat": 42.48059,
-    "lng": -83.4754913
-  },
-  {
     "id": "5825962652",
     "name": "Joel D Foster, DPM - Lee's Summit, MO",
     "address": "6 Northeast Sycamore Street",
@@ -898,6 +898,18 @@
     "website": "joelfosterdpm.com",
     "lat": 38.933749,
     "lng": -94.3818809
+  },
+  {
+    "id": "18686233751",
+    "name": "Bethel Medical Center for Foot and Ankle - Amarillo, TX",
+    "address": "500 Quail Creek Drive UNIT A",
+    "city": "Amarillo",
+    "state": "TX",
+    "zip": "79124",
+    "phone": "8068030765",
+    "website": "https://bethelamarillo.com",
+    "lat": 35.20729,
+    "lng": -101.8371192
   },
   {
     "id": "4510578827",
@@ -924,18 +936,6 @@
     "lng": -86.1583502
   },
   {
-    "id": "10875782677",
-    "name": "CAO - The Orthopaedic Foot & Ankle Center \u2013 Falls Church, VA",
-    "address": "6707 Democracy Boulevard",
-    "city": "Falls Church",
-    "state": "VA",
-    "zip": "20817",
-    "phone": "703-584-2040",
-    "website": "cfaortho.com",
-    "lat": 38.882334,
-    "lng": -77.1710914
-  },
-  {
     "id": "5566611218",
     "name": "South Florida Foot & Ankle Centers - Palm Beach Gardens, FL",
     "address": "11412 Okeechobee Boulevard",
@@ -946,18 +946,6 @@
     "website": "sffac.com",
     "lat": 26.8233946,
     "lng": -80.1386547
-  },
-  {
-    "id": "18686304298",
-    "name": "Douglas S. Robinson, DPM - Campbell, CA",
-    "address": "131 East Hamilton Ave.",
-    "city": "Campbell",
-    "state": "CA",
-    "zip": "95008",
-    "phone": "4083703338",
-    "website": "https://www.drrobinson.net/",
-    "lat": 37.2942348,
-    "lng": -121.9490696
   },
   {
     "id": "16724794930",
@@ -980,8 +968,20 @@
     "zip": "62062",
     "phone": "+16302619500",
     "website": "https://oakbrookpodiatrist.com/",
-    "lat": 41.850985,
-    "lng": -87.9729242
+    "lat": 41.8544081,
+    "lng": -87.9647142
+  },
+  {
+    "id": "18538092847",
+    "name": "Marion, IN - VAMC",
+    "address": "1700 East 38th Street",
+    "city": "Marion",
+    "state": "IN",
+    "zip": "46953",
+    "phone": "765-674-3321",
+    "website": "va.gov",
+    "lat": 40.5196898,
+    "lng": -85.6380802
   },
   {
     "id": "8128373013",
@@ -1008,6 +1008,18 @@
     "lng": -88.0037711
   },
   {
+    "id": "17384179124",
+    "name": "Associated Podiatrists, P.C. - Novi, MI",
+    "address": "26750 Providence Park Suite 130",
+    "city": "Novi",
+    "state": "MI",
+    "zip": "48374",
+    "phone": "2483485300",
+    "website": "associatedpodiatristspc.com",
+    "lat": 42.48059,
+    "lng": -83.4754913
+  },
+  {
     "id": "4173083701",
     "name": "Northwestern Medicine - Endeavor Health Orthopaedic Institute - Chicago, IL",
     "address": "1675 Bethany Rd",
@@ -1028,20 +1040,8 @@
     "zip": "29526",
     "phone": "+18433477111",
     "website": "https://www.conwaymedicalcenter.com/?utm_source=google&utm_medium=organic&utm_campaign=GMB",
-    "lat": 33.7864995,
-    "lng": -79.00262
-  },
-  {
-    "id": "10519645719",
-    "name": "Westfield Foot and Ankle - Westfield, IN",
-    "address": "16411 Southpark Dr, Suite B",
-    "city": "Westfield",
-    "state": "IN",
-    "zip": "46074",
-    "phone": "+13178966655",
-    "website": "https://westfieldfoot.com",
-    "lat": 40.0428151,
-    "lng": -86.1274888
+    "lat": 33.7849817,
+    "lng": -79.0006405
   },
   {
     "id": "10875645516",
@@ -1068,6 +1068,18 @@
     "lng": -86.2500066
   },
   {
+    "id": "11575548720",
+    "name": "DiFranco Family Foot Care - Erie, PA",
+    "address": "3939 W Ridge Road, Suite C1",
+    "city": "Erie",
+    "state": "PA",
+    "zip": "16506",
+    "phone": "+1 814-217-0618",
+    "website": "https://eriepodiatry.com",
+    "lat": 42.1294712,
+    "lng": -80.0852695
+  },
+  {
     "id": "11574960237",
     "name": "Central Indiana Orthopedics - Anderson, IN",
     "address": "3600 West Bethel",
@@ -1078,18 +1090,6 @@
     "website": "https://ciocenter.com",
     "lat": 40.1053196,
     "lng": -85.6802541
-  },
-  {
-    "id": "17221890937",
-    "name": "Allied Health and Chiropractic - Cleveland, OH",
-    "address": "1810 West 25th St. Unit 1",
-    "city": "Cleveland",
-    "state": "OH",
-    "zip": "44113",
-    "phone": "2166859975",
-    "website": "https://www.alliedhealthandchiro.com/",
-    "lat": 41.4996574,
-    "lng": -81.6936772
   },
   {
     "id": "10875691537",
@@ -1112,8 +1112,8 @@
     "zip": "76040",
     "phone": "+18172835151",
     "website": "footteamtexas.com",
-    "lat": 32.8324516,
-    "lng": -97.1197621
+    "lat": 32.8323586,
+    "lng": -97.1197728
   },
   {
     "id": "7167489449",
@@ -1148,8 +1148,8 @@
     "zip": "31909",
     "phone": "+1 706-324-6661",
     "website": "https://hughston.com",
-    "lat": 32.5288762,
-    "lng": -84.9586512
+    "lat": 32.5292172,
+    "lng": -84.9587031
   },
   {
     "id": "18686136754",
@@ -1198,18 +1198,6 @@
     "website": "https://imgpc.com",
     "lat": 40.6851324,
     "lng": -76.1953701
-  },
-  {
-    "id": "18686893605",
-    "name": "Healthy Feet Podiatry - Wesley Chapel, FL",
-    "address": "13801 Bruce B Downs Blvd STE 205",
-    "city": "Wesley Chapel",
-    "state": "FL",
-    "zip": "33613",
-    "phone": "8139714678",
-    "website": "healthyfeetpodiatry.com",
-    "lat": 28.1866014,
-    "lng": -82.366121
   },
   {
     "id": "31950941221",
@@ -1400,8 +1388,8 @@
     "zip": "30135",
     "phone": "+1 404-217-2700",
     "website": "gabluefoot.com",
-    "lat": 33.7458572,
-    "lng": -84.7617982
+    "lat": 33.7467822,
+    "lng": -84.759494
   },
   {
     "id": "36445318991",
@@ -1452,6 +1440,18 @@
     "lng": -85.3419069
   },
   {
+    "id": "36529748262",
+    "name": "Orthopedic Institute - Tea, SD",
+    "address": "2120 Live Stronger St",
+    "city": "Tea",
+    "state": "SD",
+    "zip": "57064",
+    "phone": "(605) 331-5890",
+    "website": "orthopedicinstitutesf.com",
+    "lat": 43.4718629,
+    "lng": -96.802272
+  },
+  {
     "id": "22429092136",
     "name": "All-Star Orthopaedics - Southlake, TX",
     "address": "910 East Southlake Boulevard",
@@ -1460,8 +1460,8 @@
     "zip": "76092",
     "phone": "972-556-2885",
     "website": "allstarortho.com",
-    "lat": 32.9416795,
-    "lng": -97.1370342
+    "lat": 32.9410076,
+    "lng": -97.1383101
   },
   {
     "id": "36528392840",
@@ -1604,8 +1604,8 @@
     "zip": "16602",
     "phone": "1 (814) 943-3668",
     "website": "https://pafootcare.com",
-    "lat": 40.4774358,
-    "lng": -78.4029702
+    "lat": 40.5193586,
+    "lng": -78.3968299
   },
   {
     "id": "20313865486",
@@ -1654,18 +1654,6 @@
     "website": "https://www.mississippisportsmedicine.com/",
     "lat": 32.3120278,
     "lng": -90.1686548
-  },
-  {
-    "id": "20653709183",
-    "name": "Trinity Foot and Ankle - Trinity, FL",
-    "address": "2439 Country Pl Blvd Ste 101",
-    "city": "Trinity",
-    "state": "FL",
-    "zip": "34655",
-    "phone": "(817) 241-2794",
-    "website": "https://trinityfootandankle.org/",
-    "lat": 28.1801635,
-    "lng": -82.6542124
   },
   {
     "id": "36527528277",
@@ -1964,8 +1952,8 @@
     "zip": "32086",
     "phone": "+19048290814",
     "website": "https://www.va.gov/north-florida-health-care/locations/leo-c-chase-jr-va-clinic/",
-    "lat": 29.8582615,
-    "lng": -81.3470129
+    "lat": 29.86022,
+    "lng": -81.348793
   },
   {
     "id": "36529745210",
@@ -2084,8 +2072,8 @@
     "zip": "71203",
     "phone": "(318) 397-1574",
     "website": "https://thefootandankleclinicofwestmonroe.com",
-    "lat": 32.5235116,
-    "lng": -92.0779293
+    "lat": 32.52376,
+    "lng": -92.077786
   },
   {
     "id": "19382388664",
@@ -2144,8 +2132,8 @@
     "zip": "47904",
     "phone": "1 (765) 449-4758",
     "website": "https://lafayettepodiatry.com",
-    "lat": 40.4253986,
-    "lng": -86.8734367
+    "lat": 40.4191229,
+    "lng": -86.8919011
   },
   {
     "id": "36529739117",
@@ -2220,6 +2208,18 @@
     "lng": -93.0538852
   },
   {
+    "id": "28713953577",
+    "name": "Conway Orthopaedic Sports and Medicine Center - Conway, AR",
+    "address": "550 Club Lane",
+    "city": "Conway",
+    "state": "AR",
+    "zip": "72034",
+    "phone": "501-504-6649",
+    "website": "https://www.conwayregional.org/services/orthopedics?y_source=1_MTg1ODE3NDEtNzE1LWxvY2F0aW9uLndlYnNp",
+    "lat": 35.0863908,
+    "lng": -92.4745881
+  },
+  {
     "id": "18686935221",
     "name": "Duke Orthopaedics Arringdon - Morrisville, NC",
     "address": "1545 Orchard Villas Ave Ste 100",
@@ -2230,18 +2230,6 @@
     "website": "https://dukehealth.org",
     "lat": 35.824341,
     "lng": -78.8300321
-  },
-  {
-    "id": "36529748262",
-    "name": "Orthopedic Institute - Tea, SD",
-    "address": "2120 Live Stronger St",
-    "city": "Tea",
-    "state": "SD",
-    "zip": "57064",
-    "phone": "(605) 331-5890",
-    "website": "orthopedicinstitutesf.com",
-    "lat": 43.4718629,
-    "lng": -96.802272
   },
   {
     "id": "18686907256",
@@ -2316,6 +2304,18 @@
     "lng": -85.4510208
   },
   {
+    "id": "20653709183",
+    "name": "Trinity Foot and Ankle - Trinity, FL",
+    "address": "2439 Country Pl Blvd Ste 101",
+    "city": "Trinity",
+    "state": "FL",
+    "zip": "34655",
+    "phone": "(817) 241-2794",
+    "website": "https://trinityfootandankle.org/",
+    "lat": 28.1801635,
+    "lng": -82.6542124
+  },
+  {
     "id": "29278095951",
     "name": "Ankle and Foot Centers of America - Marietta, GA",
     "address": "1819 Peachtree Road NE",
@@ -2372,20 +2372,20 @@
     "zip": "33322",
     "phone": "1 (954) 476-9024",
     "website": "https://www.drdavidkmorris.com/",
-    "lat": 26.1471291,
-    "lng": -80.2664117
+    "lat": 26.1486625,
+    "lng": -80.2610486
   },
   {
-    "id": "28713953577",
-    "name": "Conway Orthopaedic Sports and Medicine Center - Conway, AR",
-    "address": "550 Club Lane",
-    "city": "Conway",
-    "state": "AR",
-    "zip": "72034",
-    "phone": "501-504-6649",
-    "website": "https://www.conwayregional.org/services/orthopedics?y_source=1_MTg1ODE3NDEtNzE1LWxvY2F0aW9uLndlYnNp",
-    "lat": 35.0863908,
-    "lng": -92.4745881
+    "id": "18686893605",
+    "name": "Healthy Feet Podiatry - Wesley Chapel, FL",
+    "address": "13801 Bruce B Downs Blvd STE 205",
+    "city": "Wesley Chapel",
+    "state": "FL",
+    "zip": "33613",
+    "phone": "8139714678",
+    "website": "healthyfeetpodiatry.com",
+    "lat": 28.1866014,
+    "lng": -82.366121
   },
   {
     "id": "32909577869",
@@ -2396,8 +2396,8 @@
     "zip": "02747",
     "phone": "+15089732211",
     "website": "https://www.southcoast.org/doctors/seth-odonnell-md/#/appointment-chooser/providerId/TC103071/patientTypeId",
-    "lat": 41.6608403,
-    "lng": -70.9905271
+    "lat": 41.6754442,
+    "lng": -70.9881434
   },
   {
     "id": "39467263814",
@@ -2448,18 +2448,6 @@
     "lng": -78.7811623
   },
   {
-    "id": "39895610762",
-    "name": "Richardson Podiatry - Richardson, TX",
-    "address": "2001 N Collins Blvd Ste 103",
-    "city": "Richardson",
-    "state": "TX",
-    "zip": "75080",
-    "phone": "(972) 690-5374",
-    "website": "https://richardsonpodiatrycenter.com/",
-    "lat": 32.9481789,
-    "lng": -96.7297206
-  },
-  {
     "id": "45871969131",
     "name": "Foot & Ankle Medical Clinic - Garland & Wylie, TX (StrideCare)",
     "address": "3930 Naaman School Rd",
@@ -2468,8 +2456,8 @@
     "zip": "75040",
     "phone": "(972) 414-9800",
     "website": "https://footandanklemedical.com/",
-    "lat": 32.9528897,
-    "lng": -96.6268224
+    "lat": 32.9524362,
+    "lng": -96.6260281
   },
   {
     "id": "44952672680",
@@ -2516,8 +2504,8 @@
     "zip": "34119",
     "phone": "239-566-8800",
     "website": "gulfcoastfootcare.com",
-    "lat": 26.2128855,
-    "lng": -81.733637
+    "lat": 26.2130295,
+    "lng": -81.7334744
   },
   {
     "id": "37000573879",
@@ -2552,8 +2540,8 @@
     "zip": "37064",
     "phone": "(615) 936-7846",
     "website": "https://www.vanderbilthealth.com/locations/vanderbilt-orthopaedics-franklin?utm_source=Yext",
-    "lat": 35.9061567,
-    "lng": -86.8394948
+    "lat": 35.9064306,
+    "lng": -86.8373801
   },
   {
     "id": "38983506302",
@@ -2804,8 +2792,8 @@
     "zip": "34655",
     "phone": "727-312-3355",
     "website": "https://www.adventhealth.com/hospital/adventhealth-north-pinellas/find-doctor/doctor/ronald-troxell-dpm-1851754824",
-    "lat": 28.1742461,
-    "lng": -82.6708499
+    "lat": 28.1765522,
+    "lng": -82.6672692
   },
   {
     "id": "38656346911",
@@ -2912,8 +2900,8 @@
     "zip": "14215",
     "phone": "(716) 834-9200",
     "website": "https://www.va.gov/western-new-york-health-care/",
-    "lat": 42.9513029,
-    "lng": -78.812284
+    "lat": 42.9512149,
+    "lng": -78.8135953
   },
   {
     "id": "45071409668",
@@ -2936,8 +2924,8 @@
     "zip": "27502",
     "phone": "919-363-3310",
     "website": "www.piedmontfootclinic.com",
-    "lat": 35.745409,
-    "lng": -78.872238
+    "lat": 35.746075,
+    "lng": -78.871274
   },
   {
     "id": "39461206641",
@@ -3092,8 +3080,8 @@
     "zip": "15108",
     "phone": "(412) 262-7800",
     "website": "https://www.gpoa.com/",
-    "lat": 40.5063239,
-    "lng": -80.152981
+    "lat": 40.5063187,
+    "lng": -80.1529514
   },
   {
     "id": "36608048513",
@@ -3116,8 +3104,8 @@
     "zip": "60435",
     "phone": "630-323-6116",
     "website": "https://www.ibji.com/locations/joliet-doctors-office/",
-    "lat": 41.5389921,
-    "lng": -88.160808
+    "lat": 41.5385708,
+    "lng": -88.1607918
   },
   {
     "id": "46734938288",
@@ -3154,6 +3142,18 @@
     "website": "https://www.powershealth.org/locations/p/powers-health-community-hospital-outpatient-center-schererville",
     "lat": 41.4990332,
     "lng": -87.4758911
+  },
+  {
+    "id": "39895610762",
+    "name": "Richardson Podiatry - Richardson, TX",
+    "address": "2001 N Collins Blvd Ste 103",
+    "city": "Richardson",
+    "state": "TX",
+    "zip": "75080",
+    "phone": "(972) 690-5374",
+    "website": "https://richardsonpodiatrycenter.com/",
+    "lat": 32.9481789,
+    "lng": -96.7297206
   },
   {
     "id": "41548501543",
@@ -3596,8 +3596,8 @@
     "zip": "68701",
     "phone": "(402) 751-0600",
     "website": "https://prfootandankle.com/",
-    "lat": 42.032377,
-    "lng": -97.470212
+    "lat": 42.0326134,
+    "lng": -97.4552652
   },
   {
     "id": "53948800134",
@@ -3780,18 +3780,6 @@
     "lng": -158.077849
   },
   {
-    "id": "56131077542",
-    "name": "SportsMed Orthopaedic Specialists - Madison, AL",
-    "address": "33 Hughes Rd",
-    "city": "Madison",
-    "state": "AL",
-    "zip": "35758",
-    "phone": "(256) 521-5653",
-    "website": "https://sportsmedalabama.com/",
-    "lat": 34.756029,
-    "lng": -86.7409334
-  },
-  {
     "id": "53948569782",
     "name": "Ortho Nebraska - Council Bluffs, IA",
     "address": "1260 Valley View Dr",
@@ -3800,8 +3788,8 @@
     "zip": "51503",
     "phone": "(712) 396-2000",
     "website": "https://orthonebraska.com/location/council-bluffs/",
-    "lat": 41.2483984,
-    "lng": -95.8148183
+    "lat": 41.2463804,
+    "lng": -95.8168004
   },
   {
     "id": "56950199430",
@@ -3848,8 +3836,8 @@
     "zip": "27612",
     "phone": "9197815600",
     "website": "raleighortho.com",
-    "lat": 35.837012,
-    "lng": -78.688191
+    "lat": 35.822644,
+    "lng": -78.708631
   },
   {
     "id": "54662948386",
@@ -3960,6 +3948,18 @@
     "lng": -84.2240986
   },
   {
+    "id": "48895652747",
+    "name": "UT Health Austin - Austin, TX",
+    "address": "1601 Trinity St",
+    "city": "Austin",
+    "state": "TX",
+    "zip": "78712",
+    "phone": "+18338822737",
+    "website": "https://uthealthaustin.org",
+    "lat": 30.2781932,
+    "lng": -97.7346461
+  },
+  {
     "id": "55508212364",
     "name": "Capital Foot and Ankle Centers (Instride) - Wake Forest, NC",
     "address": "123 Capcom Ave Ste 2",
@@ -3996,6 +3996,18 @@
     "lng": -86.8727899
   },
   {
+    "id": "51855141439",
+    "name": "Southlake Orthopaedics - Hoover, AL",
+    "address": "4517 Southlake Pkwy",
+    "city": "Hoover",
+    "state": "AL",
+    "zip": "35244",
+    "phone": "(205) 985-4111",
+    "website": "https://southlakeorthopaedics.com/",
+    "lat": 33.3605127,
+    "lng": -86.773618
+  },
+  {
     "id": "56463215366",
     "name": "Select Ortho(CNOS) - Dakota Dunes, SD",
     "address": "575 Sioux Point Rd",
@@ -4016,8 +4028,8 @@
     "zip": "75216",
     "phone": "(214) 742-8387",
     "website": "https://www.va.gov/north-texas-health-care/",
-    "lat": 32.6946156,
-    "lng": -96.7888898
+    "lat": 32.6955002,
+    "lng": -96.7870724
   },
   {
     "id": "55357469360",
@@ -4100,8 +4112,8 @@
     "zip": "27514",
     "phone": "(919) 960-8858",
     "website": "https://www.chapelhillfootandankle.com/",
-    "lat": 35.9299903,
-    "lng": -79.0324639
+    "lat": 35.9299412,
+    "lng": -79.0326502
   },
   {
     "id": "55554620445",
@@ -4124,8 +4136,8 @@
     "zip": "73503",
     "phone": "(580) 585-5600",
     "website": "https://www.va.gov/oklahoma-city-health-care/locations/lawton-north-va-clinic/",
-    "lat": 34.659733,
-    "lng": -98.4232251
+    "lat": 34.6589102,
+    "lng": -98.4184089
   },
   {
     "id": "52808441363",
@@ -4184,8 +4196,8 @@
     "zip": "17101",
     "phone": "+14126478762",
     "website": "https://www.upmc.com/locations/hospitals/harrisburg",
-    "lat": 40.2584313,
-    "lng": -76.8802424
+    "lat": 40.2577319,
+    "lng": -76.8797312
   },
   {
     "id": "49162224541",
@@ -4196,8 +4208,8 @@
     "zip": "37067",
     "phone": " 615-791-2630",
     "website": "bjit.org",
-    "lat": 35.9176646,
-    "lng": -86.8170337
+    "lat": 35.9176626,
+    "lng": -86.8170332
   },
   {
     "id": "57140912548",
@@ -4236,6 +4248,18 @@
     "lng": -87.883619
   },
   {
+    "id": "54711421544",
+    "name": "Logan Regional Medical Center Foot and Ankle - Logan, WV",
+    "address": "79 Hospital Drive",
+    "city": "Logan",
+    "state": "WV",
+    "zip": "25601",
+    "phone": "304.831.1720",
+    "website": "https://www.loganregionalmedicalcenter.com",
+    "lat": 37.8465029,
+    "lng": -81.9945093
+  },
+  {
     "id": "56463451199",
     "name": "Tennessee Orthopaedic Alliance - Spring Hill, TN",
     "address": "8012 Station Hill Dr",
@@ -4246,18 +4270,6 @@
     "website": "https://toa.com/locations/spring-hill",
     "lat": 35.7362895,
     "lng": -86.9119459
-  },
-  {
-    "id": "51855141439",
-    "name": "Southlake Orthopaedics - Hoover, AL",
-    "address": "4517 Southlake Pkwy",
-    "city": "Hoover",
-    "state": "AL",
-    "zip": "35244",
-    "phone": "(205) 985-4111",
-    "website": "https://southlakeorthopaedics.com/",
-    "lat": 33.3605127,
-    "lng": -86.773618
   },
   {
     "id": "51465814343",
@@ -4356,6 +4368,18 @@
     "lng": -74.8309913
   },
   {
+    "id": "56131077542",
+    "name": "SportsMed Orthopaedic Specialists - Madison, AL",
+    "address": "33 Hughes Rd",
+    "city": "Madison",
+    "state": "AL",
+    "zip": "35758",
+    "phone": "(256) 521-5653",
+    "website": "https://sportsmedalabama.com/",
+    "lat": 34.7521234,
+    "lng": -86.7409992
+  },
+  {
     "id": "53077351351",
     "name": "Physicians' Clinic of Iowa - Cedar Rapids, IA",
     "address": "202 10th Street Southeast",
@@ -4364,8 +4388,20 @@
     "zip": "52403",
     "phone": "3193625118",
     "website": "pcofiowa.com",
-    "lat": 41.983357,
-    "lng": -91.6582274
+    "lat": 41.9758872,
+    "lng": -91.6704053
+  },
+  {
+    "id": "53579123893",
+    "name": "Precision Orthopedics and Sports Medicine - La Plata, MD.",
+    "address": "16 N La Plata Ct",
+    "city": "La Plata",
+    "state": "MD",
+    "zip": "20646",
+    "phone": "(301) 392-3330",
+    "website": "https://www.precisionorthomd.com/",
+    "lat": 38.529169,
+    "lng": -76.975625
   },
   {
     "id": "51025232968",
@@ -4392,18 +4428,6 @@
     "lng": -79.1894913
   },
   {
-    "id": "53579123893",
-    "name": "Precision Orthopedics and Sports Medicine - La Plata, MD.",
-    "address": "16 N La Plata Ct",
-    "city": "La Plata",
-    "state": "MD",
-    "zip": "20646",
-    "phone": "(301) 392-3330",
-    "website": "https://www.precisionorthomd.com/",
-    "lat": 38.529169,
-    "lng": -76.975625
-  },
-  {
     "id": "57248051298",
     "name": "Seattle, WA - VAMC",
     "address": "1660 South Columbian Way",
@@ -4412,8 +4436,8 @@
     "zip": "98108",
     "phone": "800-329-8387",
     "website": "https://www.va.gov/puget-sound-health-care/locations/seattle-va-medical-center/",
-    "lat": 47.5624114,
-    "lng": -122.3083385
+    "lat": 47.5622125,
+    "lng": -122.3088507
   },
   {
     "id": "53656962420",
@@ -4436,8 +4460,8 @@
     "zip": "72143",
     "phone": "(501) 207-4700",
     "website": "https://www.va.gov/central-arkansas-health-care/locations/searcy-va-clinic/",
-    "lat": 35.236427,
-    "lng": -91.7336323
+    "lat": 35.21796,
+    "lng": -91.7324233
   },
   {
     "id": "53948580628",
@@ -4500,18 +4524,6 @@
     "lng": -81.9024605
   },
   {
-    "id": "48895652747",
-    "name": "UT Health Austin - Austin, TX",
-    "address": "1601 Trinity St",
-    "city": "Austin",
-    "state": "TX",
-    "zip": "78712",
-    "phone": "+18338822737",
-    "website": "https://uthealthaustin.org",
-    "lat": 30.2771723,
-    "lng": -97.7350891
-  },
-  {
     "id": "53948768886",
     "name": "StrideCare Foot & Ankle - The Woodlands, TX",
     "address": "8000 Research Forest Drive, Suite 250",
@@ -4544,8 +4556,8 @@
     "zip": "75010",
     "phone": "(972) 394-0825",
     "website": "https://www.swpfa.com/",
-    "lat": 33.0279035,
-    "lng": -96.8842841
+    "lat": 33.0284071,
+    "lng": -96.8839854
   },
   {
     "id": "54896413204",
@@ -4716,18 +4728,6 @@
     "lng": -74.6171489
   },
   {
-    "id": "54711421544",
-    "name": "Logan Regional Medical Center Foot and Ankle - Logan, WV",
-    "address": "79 Hospital Drive",
-    "city": "Logan",
-    "state": "WV",
-    "zip": "25601",
-    "phone": "304.831.1720",
-    "website": "https://www.loganregionalmedicalcenter.com",
-    "lat": 37.8465029,
-    "lng": -81.9945093
-  },
-  {
     "id": "54830328209",
     "name": "Bone and Joint Clinic - Texas Health Care Fort Worth - Fort Worth, TX",
     "address": "1651 West Rosedale Street",
@@ -4736,8 +4736,8 @@
     "zip": "76104",
     "phone": "817-859-9215",
     "website": "https://www.thcboneandjoint.com/",
-    "lat": 32.7327489,
-    "lng": -97.3449166
+    "lat": 32.753177,
+    "lng": -97.3327459
   },
   {
     "id": "51724610640",
@@ -4796,20 +4796,8 @@
     "zip": "16001",
     "phone": "724-482-4192",
     "website": "https://butlerpodiatry.com/",
-    "lat": 40.8604672,
-    "lng": -79.8970522
-  },
-  {
-    "id": "57937777450",
-    "name": "Precision Orthopedics and Sports Medicine - Prince Frederick, MD",
-    "address": "220 Solomons Island Road N",
-    "city": "Prince Frederick",
-    "state": "MD",
-    "zip": "20678",
-    "phone": "410.535.4884",
-    "website": "https://precisionorthomd.com/",
-    "lat": 38.5418716,
-    "lng": -76.5892559
+    "lat": 40.8650843,
+    "lng": -79.9682854
   },
   {
     "id": "58352464435",
@@ -4836,6 +4824,30 @@
     "lng": -112.185994
   },
   {
+    "id": "57937777450",
+    "name": "Precision Orthopedics and Sports Medicine - Prince Frederick, MD",
+    "address": "220 Solomons Island Road N",
+    "city": "Prince Frederick",
+    "state": "MD",
+    "zip": "20678",
+    "phone": "410.535.4884",
+    "website": "https://precisionorthomd.com/",
+    "lat": 38.5418716,
+    "lng": -76.5892559
+  },
+  {
+    "id": "57940427104",
+    "name": "Precision Orthopedics and Sports Medicine - Edgewater, MD",
+    "address": "3169 Braverton Street, Suite 200",
+    "city": "Edgewater ",
+    "state": "MD",
+    "zip": "21037",
+    "phone": "410.956.1101",
+    "website": "https://precisionorthomd.com/locations/edgewater",
+    "lat": 38.9344805,
+    "lng": -76.5575862
+  },
+  {
     "id": "58184909124",
     "name": "Parkview Orthopaedic Group - Palos Heights, IL",
     "address": "7600 West College Drive",
@@ -4856,8 +4868,8 @@
     "zip": "60423",
     "phone": "815-469-3452",
     "website": "https://www.ibji.com/",
-    "lat": 41.4901298,
-    "lng": -87.8606409
+    "lat": 41.4979467,
+    "lng": -87.8495946
   },
   {
     "id": "58805153310",
@@ -4956,6 +4968,18 @@
     "lng": -111.9542209
   },
   {
+    "id": "57937900050",
+    "name": "Precision Orthopedics and Sports Medicine - Oxon Hill, MD",
+    "address": "6196 Oxon Hill Road, Suite 200",
+    "city": "Oxon Hill",
+    "state": "MD",
+    "zip": "20745",
+    "phone": "301.567.9100",
+    "website": "https://precisionorthomd.com/",
+    "lat": 38.803384,
+    "lng": -76.9896507
+  },
+  {
     "id": "57486899324",
     "name": "OrthoSC - Murrells Inlet, SC",
     "address": "3545 Frontage Rd. Suite #200 ",
@@ -5000,8 +5024,8 @@
     "zip": "80304",
     "phone": "(303) 440-3000",
     "website": "https://www.bouldermedicalcenter.com/",
-    "lat": 40.0180429,
-    "lng": -105.2800373
+    "lat": 40.0149856,
+    "lng": -105.270545
   },
   {
     "id": "61088590947",
@@ -5014,18 +5038,6 @@
     "website": "https://www.uchealth.com/en/locations/west-chester-hospital",
     "lat": 39.3596721,
     "lng": -84.3675762
-  },
-  {
-    "id": "57848183699",
-    "name": "Precision Orthopedics and Sports Medicine - Waldorf, MD",
-    "address": "3510 Old Washington Rd #100",
-    "city": "Waldorf",
-    "state": "MD",
-    "zip": "20602",
-    "phone": "(301) 498-0333",
-    "website": "https://precisionorthomd.com/locations/waldorf",
-    "lat": 38.6263882,
-    "lng": -76.9106581
   },
   {
     "id": "57983053659",
@@ -5060,8 +5072,8 @@
     "zip": "46550",
     "phone": "(574) 773-2499",
     "website": "https://www.osmc.com/",
-    "lat": 41.4469607,
-    "lng": -86.0013428
+    "lat": 41.4436096,
+    "lng": -86.0012949
   },
   {
     "id": "57848120997",
@@ -5136,18 +5148,6 @@
     "lng": -84.8784723
   },
   {
-    "id": "60370518033",
-    "name": "Lutheran Medical Group - Peru, IN (Dukes Podiatry)",
-    "address": "275 W 12th St",
-    "city": "Peru",
-    "state": "IN",
-    "zip": "46970",
-    "phone": "(765) 472-8000",
-    "website": "https://www.dukesmemorialhosp.com/",
-    "lat": 40.7563568,
-    "lng": -86.0840621
-  },
-  {
     "id": "61642498223",
     "name": "Hampton, VA - VAMC",
     "address": "100 Emancipation Drive",
@@ -5180,8 +5180,8 @@
     "zip": "43537",
     "phone": "(419) 893-5539",
     "website": "https://www.toledopodiatrist.com/",
-    "lat": 41.5625135,
-    "lng": -83.6660803
+    "lat": 41.5622303,
+    "lng": -83.6655258
   },
   {
     "id": "57673274245",
@@ -5192,8 +5192,20 @@
     "zip": "35801",
     "phone": "(256) 539-2728 ",
     "website": "visittoc.com",
-    "lat": 34.7208804,
-    "lng": -86.5770831
+    "lat": 34.720931,
+    "lng": -86.577119
+  },
+  {
+    "id": "60370518033",
+    "name": "Lutheran Medical Group - Peru, IN (Dukes Podiatry)",
+    "address": "275 W 12th St",
+    "city": "Peru",
+    "state": "IN",
+    "zip": "46970",
+    "phone": "(765) 472-8000",
+    "website": "https://www.dukesmemorialhosp.com/",
+    "lat": 40.756805,
+    "lng": -86.0823461
   },
   {
     "id": "61603931568",
@@ -5204,8 +5216,8 @@
     "zip": "27514",
     "phone": "(919) 281-1854",
     "website": "https://emergeortho.com/locations/chapel-hill/?region=triangle-region%3Futm_source%3Dgbp",
-    "lat": 35.9646099,
-    "lng": -79.0571225
+    "lat": 35.9643275,
+    "lng": -79.0561007
   },
   {
     "id": "61081564068",
@@ -5244,30 +5256,6 @@
     "lng": -81.8723084
   },
   {
-    "id": "57937900050",
-    "name": "Precision Orthopedics and Sports Medicine - Oxon Hill, MD",
-    "address": "6196 Oxon Hill Road, Suite 200",
-    "city": "Oxon Hill",
-    "state": "MD",
-    "zip": "20745",
-    "phone": "301.567.9100",
-    "website": "https://precisionorthomd.com/",
-    "lat": 38.803384,
-    "lng": -76.9896507
-  },
-  {
-    "id": "57940427104",
-    "name": "Precision Orthopedics and Sports Medicine - Edgewater, MD",
-    "address": "3169 Braverton Street, Suite 200",
-    "city": "Edgewater ",
-    "state": "MD",
-    "zip": "21037",
-    "phone": "410.956.1101",
-    "website": "https://precisionorthomd.com/locations/edgewater",
-    "lat": 38.9344805,
-    "lng": -76.5575862
-  },
-  {
     "id": "62247140003",
     "name": "Austin Foot and Ankle Specialists - Austin, TX (StrideCare)",
     "address": "5000 Bee Caves Rd Ste 202",
@@ -5280,18 +5268,6 @@
     "lng": -97.7474086
   },
   {
-    "id": "58451824041",
-    "name": "Bay Mills Health Center - Brimley, MI",
-    "address": "12455 W Lakeshore Drive",
-    "city": "Brimley",
-    "state": "MI",
-    "zip": "49715",
-    "phone": "(906) 248-5527",
-    "website": "baymillshealthcenter.com",
-    "lat": 46.4130341,
-    "lng": -84.5919173
-  },
-  {
     "id": "62356533905",
     "name": "Boulder Medical Center - Louisville, CO (Health Park Drive)",
     "address": "80 Health Park Dr., Suites 100 & 200",
@@ -5302,6 +5278,18 @@
     "website": "https://www.bouldermedicalcenter.com/",
     "lat": 39.977763,
     "lng": -105.1319296
+  },
+  {
+    "id": "58451824041",
+    "name": "Bay Mills Health Center - Brimley, MI",
+    "address": "12455 W Lakeshore Drive",
+    "city": "Brimley",
+    "state": "MI",
+    "zip": "49715",
+    "phone": "(906) 248-5527",
+    "website": "baymillshealthcenter.com",
+    "lat": 46.4130341,
+    "lng": -84.5919173
   },
   {
     "id": "58429147956",
@@ -5336,7 +5324,19 @@
     "zip": "83404",
     "phone": "+12088261270",
     "website": "https://www.alpinefootandankle.clinic/",
-    "lat": 43.4715631,
-    "lng": -111.9887663
+    "lat": 43.4720957,
+    "lng": -111.9886469
+  },
+  {
+    "id": "57848183699",
+    "name": "Precision Orthopedics and Sports Medicine - Waldorf, MD",
+    "address": "3510 Old Washington Rd #100",
+    "city": "Waldorf",
+    "state": "MD",
+    "zip": "20602",
+    "phone": "(301) 498-0333",
+    "website": "https://precisionorthomd.com/locations/waldorf",
+    "lat": 38.6263882,
+    "lng": -76.9106581
   }
 ]
