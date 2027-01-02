@@ -1,17 +1,5 @@
 [
   {
-    "id": "17384179124",
-    "name": "Associated Podiatrists, P.C. - Novi, MI",
-    "address": "26750 Providence Park Suite 130",
-    "city": "Novi",
-    "state": "MI",
-    "zip": "48374",
-    "phone": "2483485300",
-    "website": "associatedpodiatristspc.com",
-    "lat": 42.48059,
-    "lng": -83.4754913
-  },
-  {
     "id": "18403808133",
     "name": "Florida Orthopaedic Institute - Temple Terrace, FL",
     "address": "13020 Telecom Parkway North",
@@ -80,8 +68,8 @@
     "zip": "19805",
     "phone": "302-994-2511",
     "website": "va.gov",
-    "lat": 39.7414885,
-    "lng": -75.6069545
+    "lat": 39.7406357,
+    "lng": -75.6049335
   },
   {
     "id": "4164380675",
@@ -104,8 +92,8 @@
     "zip": "27610",
     "phone": "1 (919) 231-7969",
     "website": "https://www.footandankleassoc.com/",
-    "lat": 35.7849719,
-    "lng": -78.5907586
+    "lat": 35.7843538,
+    "lng": -78.5908618
   },
   {
     "id": "6854017058",
@@ -212,8 +200,8 @@
     "zip": "28806",
     "phone": "8283501880",
     "website": "https://moorefootandankle.com",
-    "lat": 35.5742604,
-    "lng": -82.6139439
+    "lat": 35.57426,
+    "lng": -82.6139434
   },
   {
     "id": "11575364359",
@@ -224,8 +212,8 @@
     "zip": "62062",
     "phone": "+16302619500",
     "website": "https://oakbrookpodiatrist.com/",
-    "lat": 41.8605496,
-    "lng": -87.9711155
+    "lat": 41.8470697,
+    "lng": -87.9817931
   },
   {
     "id": "3921164101",
@@ -308,8 +296,8 @@
     "zip": "20602",
     "phone": "+1 301-868-3899",
     "website": "somdfootandankle.com",
-    "lat": 38.6263882,
-    "lng": -76.9106581
+    "lat": 38.6164581,
+    "lng": -76.8904975
   },
   {
     "id": "18686241190",
@@ -356,8 +344,8 @@
     "zip": "31909",
     "phone": "+1 706-324-6661",
     "website": "https://hughston.com",
-    "lat": 32.5292172,
-    "lng": -84.9587031
+    "lat": 32.5288762,
+    "lng": -84.9586512
   },
   {
     "id": "6610570314",
@@ -392,8 +380,8 @@
     "zip": "95008",
     "phone": "4083703338",
     "website": "https://www.drrobinson.net/",
-    "lat": 37.2942348,
-    "lng": -121.9490696
+    "lat": 37.2940804,
+    "lng": -121.9461932
   },
   {
     "id": "7186461611",
@@ -440,8 +428,8 @@
     "zip": "84604",
     "phone": "8013743010",
     "website": "randygarrdpm.com",
-    "lat": 40.2525232,
-    "lng": -111.6592371
+    "lat": 40.2524442,
+    "lng": -111.6592464
   },
   {
     "id": "18686210665",
@@ -572,8 +560,8 @@
     "zip": "01107",
     "phone": "4137854666",
     "website": "https://neortho.com",
-    "lat": 42.121761,
-    "lng": -72.611009
+    "lat": 42.1214617,
+    "lng": -72.6107274
   },
   {
     "id": "10875675802",
@@ -584,8 +572,8 @@
     "zip": "79416",
     "phone": "+18067974985",
     "website": "www.greatbones.com",
-    "lat": 33.60323,
-    "lng": -101.913362
+    "lat": 33.593353,
+    "lng": -101.916419
   },
   {
     "id": "10519645719",
@@ -696,6 +684,18 @@
     "lng": -82.255371
   },
   {
+    "id": "17384179124",
+    "name": "Associated Podiatrists, P.C. - Novi, MI",
+    "address": "26750 Providence Park Suite 130",
+    "city": "Novi",
+    "state": "MI",
+    "zip": "48374",
+    "phone": "2483485300",
+    "website": "associatedpodiatristspc.com",
+    "lat": 42.48059,
+    "lng": -83.4754913
+  },
+  {
     "id": "17700004522",
     "name": "Beloit Health System - Beloit, WI",
     "address": "1905 E Huebbe Pkwy",
@@ -752,8 +752,8 @@
     "zip": "12203",
     "phone": "1 (518) 482-4321",
     "website": "https://albanypodiatry.com",
-    "lat": 42.6839082,
-    "lng": -73.8373568
+    "lat": 42.6840322,
+    "lng": -73.8372098
   },
   {
     "id": "10874875938",
@@ -788,8 +788,8 @@
     "zip": "75246",
     "phone": "+1 844-279-3627",
     "website": "bswhealth.com",
-    "lat": 32.7884786,
-    "lng": -96.7827661
+    "lat": 32.7899432,
+    "lng": -96.7779235
   },
   {
     "id": "16724815794",
@@ -848,8 +848,8 @@
     "zip": "60014",
     "phone": "+1 847-639-5800",
     "website": "https://illinoisfoot.com",
-    "lat": 42.2486921,
-    "lng": -88.2935504
+    "lat": 42.2486906,
+    "lng": -88.2938505
   },
   {
     "id": "18686199561",
@@ -872,8 +872,8 @@
     "zip": "84403",
     "phone": "(801) 627-2122",
     "website": "wasatchfai.com",
-    "lat": 41.1665635,
-    "lng": -111.9580319
+    "lat": 41.1654954,
+    "lng": -111.9555183
   },
   {
     "id": "8136309580",
@@ -884,8 +884,8 @@
     "zip": "76210",
     "phone": "+1 940-300-3054",
     "website": "https://completefootandanklecare.com",
-    "lat": 33.173267,
-    "lng": -97.096431
+    "lat": 33.173028,
+    "lng": -97.096327
   },
   {
     "id": "11575511396",
@@ -1040,8 +1040,8 @@
     "zip": "29526",
     "phone": "+18433477111",
     "website": "https://www.conwaymedicalcenter.com/?utm_source=google&utm_medium=organic&utm_campaign=GMB",
-    "lat": 33.7849817,
-    "lng": -79.0006405
+    "lat": 33.7864995,
+    "lng": -79.00262
   },
   {
     "id": "7187107645",
@@ -1352,8 +1352,8 @@
     "zip": "02301",
     "phone": "+15085834500",
     "website": "https://www.va.gov/boston-health-care/locations/brockton-va-medical-center/",
-    "lat": 42.0602699,
-    "lng": -71.0535323
+    "lat": 42.0608175,
+    "lng": -71.0531918
   },
   {
     "id": "28867486987",
@@ -1724,8 +1724,8 @@
     "zip": "34292",
     "phone": "+1 941-485-1505",
     "website": "https://suncoastorthopaedic.com",
-    "lat": 27.0832361,
-    "lng": -82.3926178
+    "lat": 27.0832366,
+    "lng": -82.3926148
   },
   {
     "id": "29703192462",
@@ -1772,8 +1772,8 @@
     "zip": "42718",
     "phone": "(270) 465-0632",
     "website": "www.trhosp.org",
-    "lat": 37.3410134,
-    "lng": -85.3454496
+    "lat": 37.351812,
+    "lng": -85.3528085
   },
   {
     "id": "18686334031",
@@ -1832,8 +1832,8 @@
     "zip": "34655",
     "phone": "727-372-6637",
     "website": "floridajointcare.com",
-    "lat": 28.1898371,
-    "lng": -82.6667834
+    "lat": 28.1898351,
+    "lng": -82.6667804
   },
   {
     "id": "36527335793",
@@ -1964,8 +1964,8 @@
     "zip": "32086",
     "phone": "+19048290814",
     "website": "https://www.va.gov/north-florida-health-care/locations/leo-c-chase-jr-va-clinic/",
-    "lat": 29.8582615,
-    "lng": -81.3470129
+    "lat": 29.86022,
+    "lng": -81.348793
   },
   {
     "id": "36529745210",
@@ -2084,8 +2084,8 @@
     "zip": "48183",
     "phone": "(734) 479-8383",
     "website": "athenspodiatrygroup.com",
-    "lat": 42.0987419,
-    "lng": -83.2259662
+    "lat": 42.162788,
+    "lng": -83.2267938
   },
   {
     "id": "30287510912",
@@ -2108,8 +2108,8 @@
     "zip": "86001",
     "phone": "+1 928-772-5320",
     "website": "",
-    "lat": 35.2103477,
-    "lng": -111.6407503
+    "lat": 35.2103481,
+    "lng": -111.6406038
   },
   {
     "id": "36407809301",
@@ -2288,8 +2288,8 @@
     "zip": "71203",
     "phone": "(318) 397-1574",
     "website": "https://thefootandankleclinicofwestmonroe.com",
-    "lat": 32.5235116,
-    "lng": -92.0779293
+    "lat": 32.52376,
+    "lng": -92.077786
   },
   {
     "id": "29278095951",
@@ -2360,8 +2360,8 @@
     "zip": "33322",
     "phone": "1 (954) 476-9024",
     "website": "https://www.drdavidkmorris.com/",
-    "lat": 26.1486625,
-    "lng": -80.2610486
+    "lat": 26.1471291,
+    "lng": -80.2664117
   },
   {
     "id": "22531852948",
@@ -2384,8 +2384,8 @@
     "zip": "02747",
     "phone": "+15089732211",
     "website": "https://www.southcoast.org/doctors/seth-odonnell-md/#/appointment-chooser/providerId/TC103071/patientTypeId",
-    "lat": 41.6895377,
-    "lng": -70.9921311
+    "lat": 41.652263,
+    "lng": -70.9875477
   },
   {
     "id": "36527864472",
@@ -2480,8 +2480,8 @@
     "zip": "75040",
     "phone": "(972) 414-9800",
     "website": "https://footandanklemedical.com/",
-    "lat": 32.9528897,
-    "lng": -96.6268224
+    "lat": 32.9524362,
+    "lng": -96.6260281
   },
   {
     "id": "44952672680",
@@ -2552,8 +2552,8 @@
     "zip": "68144",
     "phone": "(402) 751-0600",
     "website": "https://prfootandankle.com/",
-    "lat": 41.2326252,
-    "lng": -96.0905852
+    "lat": 41.2326244,
+    "lng": -96.0905488
   },
   {
     "id": "41552083349",
@@ -2900,8 +2900,8 @@
     "zip": "46526",
     "phone": "(574) 533-0300",
     "website": "https://www.osmc.com/contact-locations/orthopedic-clinic-goshen-in/",
-    "lat": 41.5517039,
-    "lng": -85.8075771
+    "lat": 41.5515293,
+    "lng": -85.808715
   },
   {
     "id": "48256069177",
@@ -3056,8 +3056,8 @@
     "zip": "15108",
     "phone": "(412) 262-7800",
     "website": "https://www.gpoa.com/",
-    "lat": 40.5063187,
-    "lng": -80.1529514
+    "lat": 40.5063239,
+    "lng": -80.152981
   },
   {
     "id": "36608048513",
@@ -3392,8 +3392,8 @@
     "zip": "50125",
     "phone": "5156661151",
     "website": "https://www.indianolafootandankle.com/",
-    "lat": 41.3744817,
-    "lng": -93.5594612
+    "lat": 41.3740685,
+    "lng": -93.5593573
   },
   {
     "id": "37393105934",
@@ -3680,8 +3680,8 @@
     "zip": "75010",
     "phone": "(972) 394-0825",
     "website": "https://www.swpfa.com/",
-    "lat": 33.0279035,
-    "lng": -96.8842841
+    "lat": 33.0284071,
+    "lng": -96.8839854
   },
   {
     "id": "57352168246",
@@ -3764,8 +3764,8 @@
     "zip": "33411",
     "phone": "(561) 793-6170",
     "website": "https://www.sffac.com",
-    "lat": 26.7061686,
-    "lng": -80.2230628
+    "lat": 26.7061908,
+    "lng": -80.222782
   },
   {
     "id": "51224416104",
@@ -3836,8 +3836,8 @@
     "zip": "51503",
     "phone": "(712) 396-2000",
     "website": "https://orthonebraska.com/location/council-bluffs/",
-    "lat": 41.2483984,
-    "lng": -95.8148183
+    "lat": 41.2463804,
+    "lng": -95.8168004
   },
   {
     "id": "56950199430",
@@ -3908,8 +3908,8 @@
     "zip": "73034",
     "phone": "(405) 768-1600",
     "website": "saintsortho.com",
-    "lat": 35.6522465,
-    "lng": -97.4175151
+    "lat": 35.6520431,
+    "lng": -97.4173658
   },
   {
     "id": "54662948386",
@@ -3932,8 +3932,8 @@
     "zip": "37067",
     "phone": " 615-791-2630",
     "website": "bjit.org",
-    "lat": 35.9176646,
-    "lng": -86.8170337
+    "lat": 35.9176626,
+    "lng": -86.8170332
   },
   {
     "id": "56463246094",
@@ -3980,8 +3980,8 @@
     "zip": "27608",
     "phone": "(919) 829-0076",
     "website": "https://www.northcarolinafootandankle.com/",
-    "lat": 35.7997938,
-    "lng": -78.6462718
+    "lat": 35.7998576,
+    "lng": -78.6457365
   },
   {
     "id": "56468635675",
@@ -4088,8 +4088,8 @@
     "zip": "78712",
     "phone": "+18338822737",
     "website": "https://uthealthaustin.org",
-    "lat": 30.2781932,
-    "lng": -97.7346461
+    "lat": 30.2771723,
+    "lng": -97.7350891
   },
   {
     "id": "55508212364",
@@ -4136,8 +4136,8 @@
     "zip": "35244",
     "phone": "(205) 985-4111",
     "website": "https://southlakeorthopaedics.com/",
-    "lat": 33.3605127,
-    "lng": -86.773618
+    "lat": 33.3601254,
+    "lng": -86.7720102
   },
   {
     "id": "56463215366",
@@ -4256,8 +4256,8 @@
     "zip": "17101",
     "phone": "+14126478762",
     "website": "https://www.upmc.com/locations/hospitals/harrisburg",
-    "lat": 40.2577319,
-    "lng": -76.8797312
+    "lat": 40.2584313,
+    "lng": -76.8802424
   },
   {
     "id": "57140912548",
@@ -4292,8 +4292,8 @@
     "zip": "25601",
     "phone": "304.831.1720",
     "website": "https://www.loganregionalmedicalcenter.com",
-    "lat": 37.8465029,
-    "lng": -81.9945093
+    "lat": 37.8465102,
+    "lng": -81.9945336
   },
   {
     "id": "56463451199",
@@ -4544,8 +4544,8 @@
     "zip": "27545",
     "phone": "(919) 385-3666",
     "website": "https://www.dukehealth.org/locations/duke-orthopaedics-of-knightdale",
-    "lat": 35.7962127,
-    "lng": -78.5186412
+    "lat": 35.7980043,
+    "lng": -78.5182916
   },
   {
     "id": "56925003055",
@@ -4676,8 +4676,8 @@
     "zip": "74006",
     "phone": "402-207-9168",
     "website": "https://prfootandankle.com/service-area/bartlesville/",
-    "lat": 36.7295323,
-    "lng": -95.9349937
+    "lat": 36.7301632,
+    "lng": -95.9352685
   },
   {
     "id": "53948662590",
@@ -4784,8 +4784,8 @@
     "zip": "16001",
     "phone": "724-482-4192",
     "website": "https://butlerpodiatry.com/",
-    "lat": 40.8650843,
-    "lng": -79.9682854
+    "lat": 40.8648894,
+    "lng": -79.9681915
   },
   {
     "id": "51934461028",
@@ -4992,6 +4992,18 @@
     "lng": -95.6349463
   },
   {
+    "id": "61081606510",
+    "name": "OrthoKagan Orthopedic and NeuroSpine Institute - Fort Myers, FL",
+    "address": "3210 Cleveland Ave #100",
+    "city": "Fort Myers",
+    "state": "FL",
+    "zip": "33901",
+    "phone": "(239) 936-6778",
+    "website": "https://orthokagan.com/",
+    "lat": 26.640628,
+    "lng": -81.8723084
+  },
+  {
     "id": "62356534332",
     "name": "Boulder Medical Center - Boulder, CO (Broadway)",
     "address": "2750 Broadway Street",
@@ -5002,6 +5014,18 @@
     "website": "https://www.bouldermedicalcenter.com/",
     "lat": 40.0180429,
     "lng": -105.2800373
+  },
+  {
+    "id": "58030706062",
+    "name": "Alpine Foot and Ankle - Idaho Falls, ID",
+    "address": "2920 Cortez Avenue",
+    "city": "Idaho Falls",
+    "state": "ID",
+    "zip": "83404",
+    "phone": "+12088261270",
+    "website": "https://www.alpinefootandankle.clinic/",
+    "lat": 43.4720957,
+    "lng": -111.9886469
   },
   {
     "id": "61088590947",
@@ -5132,8 +5156,8 @@
     "zip": "43537",
     "phone": "(419) 893-5539",
     "website": "https://www.toledopodiatrist.com/",
-    "lat": 41.5622303,
-    "lng": -83.6655258
+    "lat": 41.5625135,
+    "lng": -83.6660803
   },
   {
     "id": "57673274245",
@@ -5156,8 +5180,8 @@
     "zip": "46970",
     "phone": "(765) 472-8000",
     "website": "https://www.dukesmemorialhosp.com/",
-    "lat": 40.7563568,
-    "lng": -86.0840621
+    "lat": 40.756805,
+    "lng": -86.0823461
   },
   {
     "id": "61603931568",
@@ -5196,18 +5220,6 @@
     "lng": -87.7386565
   },
   {
-    "id": "61081606510",
-    "name": "OrthoKagan Orthopedic and NeuroSpine Institute - Fort Myers, FL",
-    "address": "3210 Cleveland Ave #100",
-    "city": "Fort Myers",
-    "state": "FL",
-    "zip": "33901",
-    "phone": "(239) 936-6778",
-    "website": "https://orthokagan.com/",
-    "lat": 26.640628,
-    "lng": -81.8723084
-  },
-  {
     "id": "62247140003",
     "name": "Austin Foot and Ankle Specialists - Austin, TX (StrideCare)",
     "address": "5000 Bee Caves Rd Ste 202",
@@ -5220,18 +5232,6 @@
     "lng": -97.7474086
   },
   {
-    "id": "62356533905",
-    "name": "Boulder Medical Center - Louisville, CO (Health Park Drive)",
-    "address": "80 Health Park Dr., Suites 100 & 200",
-    "city": "Louisville",
-    "state": "CO",
-    "zip": "80027",
-    "phone": "303-673-0448",
-    "website": "https://www.bouldermedicalcenter.com/",
-    "lat": 39.977763,
-    "lng": -105.1319296
-  },
-  {
     "id": "58451824041",
     "name": "Bay Mills Health Center - Brimley, MI",
     "address": "12455 W Lakeshore Drive",
@@ -5242,6 +5242,18 @@
     "website": "baymillshealthcenter.com",
     "lat": 46.4130341,
     "lng": -84.5919173
+  },
+  {
+    "id": "62356533905",
+    "name": "Boulder Medical Center - Louisville, CO (Health Park Drive)",
+    "address": "80 Health Park Dr., Suites 100 & 200",
+    "city": "Louisville",
+    "state": "CO",
+    "zip": "80027",
+    "phone": "303-673-0448",
+    "website": "https://www.bouldermedicalcenter.com/",
+    "lat": 39.977763,
+    "lng": -105.1319296
   },
   {
     "id": "58429147956",
@@ -5266,17 +5278,5 @@
     "website": "https://precisionorthomd.com/locations/waldorf",
     "lat": 38.6263882,
     "lng": -76.9106581
-  },
-  {
-    "id": "58030706062",
-    "name": "Alpine Foot and Ankle - Idaho Falls, ID",
-    "address": "2920 Cortez Avenue",
-    "city": "Idaho Falls",
-    "state": "ID",
-    "zip": "83404",
-    "phone": "+12088261270",
-    "website": "https://www.alpinefootandankle.clinic/",
-    "lat": 43.4715631,
-    "lng": -111.9887663
   }
 ]
